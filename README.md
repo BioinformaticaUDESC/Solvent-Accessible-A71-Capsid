@@ -64,3 +64,19 @@ Data in data/: CC BY 4.0 (LICENSE-DATA.txt).
 No additional license is assigned here to figures/ or manuscript/.
 Existing third-party notices retain their effect. See LICENSE and CITATION.cff.
 No release or DOI is claimed by this preparation step.
+
+## Revision of December 2026
+
+The revision in response to peer review added the analyses in `code/benchmark/`
+and `code/redocking/`, the tables in `data/figures_v32/`, and the revised
+manuscript in `manuscript/`.
+
+Read `CHANGELOG.md` for the results, including the negative ones: the descriptor
+does **not** outperform a fitted combination of accessible area and radial
+percentile on mean ranking accuracy, and negative predictive value does not
+distinguish the three descriptors at this contact prevalence. The measured
+advantage is at a fixed threshold applied without fitting.
+
+`docs/ANALISES_V32.md` maps each review item to the script that answers it and
+records the errors found in this repository's own code during the revision.
+`docs/REPRODUZIR_V32.md` gives the commands.

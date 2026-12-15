@@ -1,0 +1,7 @@
+pdb_id	organismo	n_residuos	n_contatos	retencao_106	rejeicao_106	auc_cone
+6IHB	Adeno-associated virus 2 (isolate Srivastava/1982) | Homo sapiens	517	25	0.9600	0.6626	0.9183
+6JCQ	Homo sapiens | Adeno-associated virus - 1	518	18	1.0000	0.6540	0.9352
+6JCS	Adeno-associated virus - 5 | Homo sapiens	516	20	0.9000	0.6290	0.7960
+6NZ0	Homo sapiens | Adeno-associated virus - 2	499	24	1.0000	0.6526	0.9201
+7KPN	Homo sapiens | Adeno-associated virus - 5	516	20	0.8500	0.6290	0.7679
+7TI5	Homo sapiens | Adeno-associated virus	518	16	0.8125	0.6215	0.7717

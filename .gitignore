@@ -16,3 +16,10 @@ __pycache__/
 .DS_Store
 .env
 .env.*
+
+# saidas pesadas do re-docking: nao versionadas.
+# o que e versionado e a exportacao por pose em data/figures_v32/
+gso_*.out
+top_*.pdb
+swarm_*/
+lightdock_*.pdb

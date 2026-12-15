@@ -1,0 +1,9 @@
+run_id	contexto	braco	seed	n_poses	contatos_res22	dist_min_A	dist_mediana_A	estado
+isolado__membrane__157326198	isolado	membrane	157326198	100	0	10.7094	13.8745	ok
+isolado__membrane__1700895864	isolado	membrane	1700895864	100	0	4.0469	9.9295	ok
+isolado__membrane__324324	isolado	membrane	324324	100	0	9.1343	12.0310	ok
+isolado__naive__157326198	isolado	naive	157326198	100	0	13.7469	20.9910	ok
+isolado__naive__1700895864	isolado	naive	1700895864	100	0	4.2953	7.4154	ok
+isolado__naive__324324	isolado	naive	324324	100	0	10.2364	25.9010	ok
+montado__naive__157326198	montado	naive	157326198	0				vazia
+montado__naive__324324	montado	naive	324324	100	36	2.8207	19.3740	Kabsch sobre 2299 atomos, RMSD 0.0000 A
